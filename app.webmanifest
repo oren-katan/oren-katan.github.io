@@ -1,0 +1,18 @@
+{
+  "id": "/app",
+  "name": "אורן קטן",
+  "short_name": "אורן קטן",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "share_target": { "action": "/app/ads/new", "method": "GET", "params": { "title": "title", "text": "text", "url": "url" } },
+  "background_color": "#21409a",
+  "theme_color": "#21409a",
+  "icons": [
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/brand/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
